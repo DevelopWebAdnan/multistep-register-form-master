@@ -9,7 +9,7 @@
 
   <title>Multi-step Register Form | devChallenges.io</title>
 
-  <!--/* Button Gradient */
+  <!--  /* Button Gradient */
 background: linear-gradient(180deg, #845eee 0%, #652cd1 100%);
 
 /* Border Gradient */
@@ -17,7 +17,8 @@ background: linear-gradient(
   120deg,
   rgba(229, 231, 235, 0.5) 0.05%,
   rgba(229, 231, 235, 0) 25.05%
-); -->
+); 
+-->
 
   <!-- Google font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,6 +41,14 @@ background: linear-gradient(
         --color-multistep-primary-bg: #121826;
         --color-multistep-secondary-bg: #212936;
         --color-multistep-sphere: #394150;
+        --multistep-button: 180deg, #845eee 0%, #652cd1 100%;
+        --multistep-border-gradient: 120deg,
+        rgba(229, 231, 235, 0.5) 0.05%,
+        rgba(229, 231, 235, 0) 25.05%;
+        /* --multistep-border-gradient2: background: linear-gradient(120deg,
+        rgba(229, 231, 235, 0.5) 0.05%,
+        rgba(229, 231, 235, 0) 25.05%
+        );  */
       }
     </style>
 
@@ -80,24 +89,32 @@ background: linear-gradient(
     <section>
       <div class="flex flex-col items-center justify-center gap-4">
         <!-- Register form start -->
-        <div class="bg-multistep-secondary-bg p-10 rounded-2xl w-xl">
-          <h3 class="text-xl font-semibold mb-10">Register</h3>
-          <form>
-            <label for="input-name" class="text-sm">Name
-              <input id="input-name" type="text" name="name" class="border border-[#4D5562] w-full p-4 rounded-2xl mt-2 mb-6" placeholder="Enter your name" autocomplete="off">
-            </label>
-            <label for="input-email">Email
-              <input id="input-email" type="email" name="email" class="border border-[#4D5562] w-full p-4 rounded-2xl mt-2" placeholder="Example@gmail.com" autocomplete="off">
-            </label>
-            <div class="text-center mt-8">
-              <button id="btn-register" class="bg-linear-to-b from-[#845EEE] to-[#5425AF] py-3 px-10 rounded-3xl font-medium text-sm">Continue</button>
-            </div>
-          </form>
+        <div class="bg-linear-(--multistep-border-gradient) p-0.5 rounded-2xl">
+          <div class="bg-multistep-secondary-bg p-10 rounded-2xl w-xl">
+            <h3 class="text-xl font-semibold mb-10">Register</h3>
+            <form>
+              <label for="input-name" class="text-sm">Name
+                <input id="input-name" type="text" name="name"
+                  class="border border-[#4D5562] w-full p-4 rounded-2xl mt-2 mb-6" placeholder="Enter your name"
+                  autocomplete="off" required>
+              </label>
+              <label for="input-email">Email
+                <input id="input-email" type="email" name="email"
+                  class="border border-[#4D5562] w-full p-4 rounded-2xl mt-2" placeholder="Example@gmail.com"
+                  autocomplete="off">
+              </label>
+              <div class="text-center mt-8">
+                <button id="btn-register"
+                  class="bg-linear-(--multistep-button) py-3 px-10 rounded-3xl font-medium text-sm">Continue</button>
+              </div>
+            </form>
+          </div>
         </div>
         <div class="text-xs flex justify-center gap-6">
           <p class="text-[#A1A1A9]">Step 1 of 3</p>
           <div class="space-x-3">
-            <span class="text-multistep-active bg-multistep-active-bg p-1 rounded-full"><i class="fa-solid fa-circle"></i></span>
+            <span class="text-multistep-active bg-multistep-active-bg p-1 rounded-full"><i
+                class="fa-solid fa-circle"></i></span>
             <span class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></span>
             <span class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></span>
           </div>
@@ -106,56 +123,68 @@ background: linear-gradient(
       </div>
       <div class="flex flex-col items-center justify-center gap-4">
         <!-- Interested topic form start -->
-        <div class="bg-multistep-secondary-bg p-10 rounded-2xl w-xl">
-          <h3 class="text-xl font-semibold mb-10">Which topics you are interested in?</h3>
-          <form class="space-y-5">
-            <!-- <select name="topic" id="topic">
-              <option class="text-[#A1A1A9] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 mb-6 bg-[#4D5562]" value="software development">Software Development</option>
-              <option class="bg-[#4D5562] border border-[#A1A1A9]" value="user experience">User Experience</option>
-              <option value="graphic design">Graphic Design</option>
-            </select> -->
-            <div class="text-[#E5E7EB] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 bg-[#394150]">Software Development</div>
-            <div class="text-[#E5E7EB] w-full p-4 rounded-2xl mt-2 bg-[#5425AF] border border-[#845EEE]">User Experience</div>
-            <div class="text-[#E5E7EB] w-full p-4 rounded-2xl mt-2 bg-[#394150] border border-[#4D5562]">Graphic Design</div>
-            <div class="text-center mt-8">
-              <button class="bg-linear-to-b from-[#845EEE] to-[#5425AF] py-3 px-10 rounded-3xl font-medium text-sm">Continue</button>
-            </div>
-          </form>
-        </div>
+         <div class="bg-linear-(--multistep-border-gradient) p-0.5 rounded-2xl">
+           <div class="bg-multistep-secondary-bg p-10 rounded-2xl w-xl">
+             <h3 class="text-xl font-semibold mb-10">Which topics you are interested in?</h3>
+             <form class="space-y-5">
+               <!-- <select name="topic" id="topic">
+                 <option class="text-[#A1A1A9] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 mb-6 bg-[#4D5562]" value="software development">Software Development</option>
+                 <option class="bg-[#4D5562] border border-[#A1A1A9]" value="user experience">User Experience</option>
+                 <option value="graphic design">Graphic Design</option>
+               </select> -->
+               <div class="text-[#E5E7EB] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 bg-[#394150]">Software
+                 Development</div>
+               <div class="text-[#E5E7EB] w-full p-4 rounded-2xl mt-2 bg-[#5425AF] border border-[#845EEE]">User Experience
+               </div>
+               <div class="text-[#E5E7EB] w-full p-4 rounded-2xl mt-2 bg-[#394150] border border-[#4D5562]">Graphic Design
+               </div>
+               <div class="text-center mt-8">
+                 <button
+                   class="bg-linear-(--multistep-button) py-3 px-10 rounded-3xl font-medium text-sm">Continue</button>
+               </div>
+             </form>
+           </div>
+         </div>
         <div class="text-xs flex justify-center gap-6">
           <p class="text-[#A1A1A9]">Step 2 of 3</p>
           <div>
             <span class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></span>
-            <span class="text-multistep-active bg-multistep-active-bg p-1 rounded-full"><i class="fa-solid fa-circle"></i></span>
-            <span class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></span></div>
+            <span class="text-multistep-active bg-multistep-active-bg p-1 rounded-full"><i
+                class="fa-solid fa-circle"></i></span>
+            <span class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></span>
+          </div>
         </div>
         <!-- Interested topic form end -->
       </div>
       <div class="flex flex-col items-center justify-center gap-4">
         <!-- Summary start -->
-        <div class="bg-multistep-secondary-bg p-10 rounded-2xl w-xl">
-          <h3 class="text-xl font-semibold mb-10">Summary</h3>
-          <div>
-            <p class="mb-1"><span class="text-[#A1A1A9]">Name:</span> Emily Johnson</p>
-            <p>Email: emily@emilyjohnsonstl.com</p>
-            <ul class="mt-6 list-disc">
-              <p class="text-[#A1A1A9] mb-1">Topics:</p>
-              <div class="pl-6">
-                <li class="mb-1">User Experience</li>
-                <li>Graphic Design</li>
-              </div>
-            </ul>
-            <div class="text-center mt-8">
-              <button class="bg-linear-to-b from-[#845EEE] to-[#5425AF] py-3 px-10 rounded-3xl font-medium text-sm">Continue</button>
-            </div>
-          </div>
-        </div>
+         <div class="bg-linear-(--multistep-border-gradient) p-0.5 rounded-2xl">
+           <div class="bg-multistep-secondary-bg p-10 rounded-2xl w-xl">
+             <h3 class="text-xl font-semibold mb-10">Summary</h3>
+             <div>
+               <p class="mb-1"><span class="text-[#A1A1A9]">Name:</span> Emily Johnson</p>
+               <p>Email: emily@emilyjohnsonstl.com</p>
+               <ul class="mt-6 list-disc">
+                 <p class="text-[#A1A1A9] mb-1">Topics:</p>
+                 <div class="pl-6">
+                   <li class="mb-1">User Experience</li>
+                   <li>Graphic Design</li>
+                 </div>
+               </ul>
+               <div class="text-center mt-8">
+                 <button
+                   class="bg-linear-(--multistep-button) py-3 px-10 rounded-3xl font-medium text-sm">Continue</button>
+               </div>
+             </div>
+           </div>
+         </div>
         <div class="text-xs flex justify-center gap-6">
           <p class="text-[#A1A1A9]">Step 3 of 3</p>
           <div>
             <span class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></span>
             <span class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></span>
-            <span class="text-multistep-active bg-multistep-active-bg p-1 rounded-full"><i class="fa-solid fa-circle"></i></span>
+            <span class="text-multistep-active bg-multistep-active-bg p-1 rounded-full"><i
+                class="fa-solid fa-circle"></i></span>
           </div>
         </div>
         <!-- Summary end -->
