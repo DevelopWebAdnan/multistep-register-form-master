@@ -101,7 +101,7 @@ background: linear-gradient(
               <label for="input-email">Email
                 <input id="input-email" type="email" name="email"
                   class="border border-[#4D5562] w-full p-4 rounded-2xl mt-2" placeholder="Example@gmail.com"
-                  autocomplete="off">
+                  autocomplete="off" required>
               </label>
               <div class="text-center mt-8">
                 <button id="btn-register"
@@ -126,20 +126,38 @@ background: linear-gradient(
          <div class="bg-linear-(--multistep-border-gradient) p-0.5 rounded-2xl">
            <div class="bg-multistep-secondary-bg p-10 rounded-2xl w-xl">
              <h3 class="text-xl font-semibold mb-10">Which topics you are interested in?</h3>
-             <form class="space-y-5">
+             <form>
                <!-- <select name="topic" id="topic">
                  <option class="text-[#A1A1A9] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 mb-6 bg-[#4D5562]" value="software development">Software Development</option>
                  <option class="bg-[#4D5562] border border-[#A1A1A9]" value="user experience">User Experience</option>
                  <option value="graphic design">Graphic Design</option>
                </select> -->
-               <div class="text-[#E5E7EB] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 bg-[#394150]">Software
-                 Development</div>
-               <div class="text-[#E5E7EB] w-full p-4 rounded-2xl mt-2 bg-[#5425AF] border border-[#845EEE]">User Experience
-               </div>
-               <div class="text-[#E5E7EB] w-full p-4 rounded-2xl mt-2 bg-[#394150] border border-[#4D5562]">Graphic Design
-               </div>
+               <!-- <div id="topic-sd" 
+               class="text-[#E5E7EB] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 bg-[#394150]">Software Development
+              </div>
+               <div id="topic-ux" 
+               class="text-[#E5E7EB] w-full p-4 rounded-2xl mt-2 bg-[#5425AF] border border-[#845EEE]">User Experience
+              </div>
+               <div id="topic-gd" 
+               class="text-[#E5E7EB] w-full p-4 rounded-2xl mt-2 bg-[#394150] border border-[#4D5562]">Graphic Design
+               </div> -->
+               <label for="input-topic-1" class="text-sm">
+                <input id="input-topic-1" type="text" name="topic-1"
+                  class="text-[#E5E7EB] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 mb-5 bg-[#394150]" placeholder="Software Development"
+                >
+              </label>
+               <label for="input-topic-2" class="text-sm">
+                <input id="input-topic-2" type="text" name="topic-2"
+                  class="text-[#E5E7EB] w-full p-4 rounded-2xl mt-2 mb-5 bg-[#5425AF] border border-[#845EEE]" placeholder="User Experience"
+                >
+              </label>
+               <label for="input-topic-3" class="text-sm">
+                <input id="input-topic-3" type="text" name="topic-3"
+                  class="text-[#E5E7EB] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 bg-[#394150]" placeholder="Graphic Design"
+                >
+              </label>
                <div class="text-center mt-8">
-                 <button
+                 <button id="btn-interested-topic"
                    class="bg-linear-(--multistep-button) py-3 px-10 rounded-3xl font-medium text-sm">Continue</button>
                </div>
              </form>
