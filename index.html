@@ -83,14 +83,14 @@ background: linear-gradient(
   </style>
 </head>
 
-<body class="bg-multistep-primary-bg bg-[url(resources/blur-radial.png)] bg-no-repeat bg-top-left text-[#E5E7EB]">
+<body class="bg-multistep-primary-bg">
 
-  <main>
-    <section>
-      <div class="flex flex-col items-center justify-center gap-4">
+  <main class="h-full bg-[url(resources/blur-radial.png)] bg-no-repeat bg-top-left text-[#E5E7EB]">
+    <section class="h-full flex flex-col items-center justify-center gap-4 p-4">
+      <!-- <div class="flex flex-col items-center justify-center gap-4"> -->
         
-        <div class="bg-linear-(--multistep-border-gradient) p-0.5 rounded-2xl">
-          <div class="bg-multistep-secondary-bg p-10 rounded-2xl w-xl">
+        <div class="bg-linear-(--multistep-border-gradient) p-0.5 rounded-2xl w-full md:w-xl">
+          <div class="bg-multistep-secondary-bg px-6 py-8 md:p-10 rounded-2xl">
             <!-- Register form start -->
              <div id="step-1">
                <h3 class="text-xl font-semibold mb-10">Register</h3>
@@ -129,8 +129,8 @@ background: linear-gradient(
           <!-- <div class="bg-multistep-secondary-bg p-10 rounded-2xl w-xl"> -->
              <!-- Interested topic form start -->
               <div id="step-2">
-                <h3 class="text-xl font-semibold mb-10">Which topics you are interested in?</h3>
-                <form class="space-y-5">
+                <h3 class="text-xl mb-10">Which topics you are interested in?</h3>
+                <form class="space-y-4">
                   <select name="topic" id="topic">
                     <option class="text-[#A1A1A9] border border-[#4D5562] w-full p-4 rounded-2xl mt-2 mb-6 bg-[#4D5562]" value="software development">Software Development</option>
                     <option class="bg-[#4D5562] border border-[#A1A1A9]" value="user experience">User Experience</option>
@@ -219,7 +219,7 @@ background: linear-gradient(
             <!-- </li> -->
           </ul>
         </div>
-      </div>
+      <!-- </div> -->
     </section>
   </main>
 

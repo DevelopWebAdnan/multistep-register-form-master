@@ -6,8 +6,6 @@ const navBtnPrev = document.querySelector('#nav-btn-prev');
 const navBtnNext = document.querySelector('#nav-btn-next');
 const navBtnSubmit = document.querySelector('#nav-btn-submit');
 
-// let isActiveBtn = navBtnPrev;
-
 navBtnPrev.addEventListener('click', function () {
   // console.log('navBtnPrev clicked, current step:', currentStep);
   prevStep();
