@@ -23,6 +23,23 @@ function showStep(step) {
 
   // Display current step in the UI
   document.getElementById(`step-${step}`).classList.remove('hidden');
+
+  // Nav button style change
+  if(step === 1) {
+    navBtnPrev.style.color='#5425AF';
+    navBtnNext.style.color='#394150';
+    navBtnSubmit.style.color='#394150';
+  }
+  else if(step === 2) {
+    navBtnNext.style.color='#5425AF';
+    navBtnPrev.style.color='#394150';
+    navBtnSubmit.style.color='#394150';
+  }
+  else {
+    navBtnSubmit.style.color='#5425AF';
+    navBtnPrev.style.color='#394150';
+    navBtnNext.style.color='#394150';
+  }
 }
 
 navBtnNext.addEventListener('click', function () {
@@ -55,6 +72,7 @@ function prevStep() {
   // console.log('Inside prevStep(){if(){}}. currentStep is:', currentStep);
     showStep(currentStep);
     document.getElementById('step-count').innerText = currentStep;
+    navBtnPrev.style.color='#5425AF'
   // }
   // else {
   //   console.log('currentStep is already 1');
@@ -63,7 +81,8 @@ function prevStep() {
 navBtnSubmit.addEventListener('click', function () {
     // console.log('navBtnSubmit clicked, current step:', currentStep);
     currentStep = 3;
-    showStep(currentStep);    
+    showStep(currentStep);
+    document.getElementById('step-count').innerText = currentStep;
 })
 
 // document
