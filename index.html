@@ -207,10 +207,16 @@ background: linear-gradient(
         <div class="text-xs flex justify-center items-center gap-6">
           <p class="text-[#A1A1A9]">Step <span id="step-count">1</span> of 3</p>
           <ul class="flex gap-3">
-            <li><button id="nav-btn-prev" class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></button></li>
-            <li><button id="nav-btn-next" class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></button></li>
+            <li class="nav-list">
+              <button id="nav-btn-prev" class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></button>
+            </li>
+            <li class="nav-list">
+              <button id="nav-btn-next" class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></button>
+            </li>
             <!-- <li id="nav-btn-submit" class="text-multistep-active bg-multistep-active-bg p-1 rounded-full"><i -->
-            <li><button id="nav-btn-submit" class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></button></li>
+            <li class="nav-list">
+              <button id="nav-btn-submit" class="text-multistep-sphere"><i class="fa-solid fa-circle"></i></button>
+            </li>
           </ul>
         </div>
       </div>
@@ -224,6 +230,7 @@ background: linear-gradient(
 
   <script src="js/register.js"></script>
   <script src="js/showStep.js"></script>
+  <script src="js/activeNavList.js"></script>
 </body>
 
 </html>
